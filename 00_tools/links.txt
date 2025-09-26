@@ -1,0 +1,9 @@
+CVs em LaTeX
+https://github.com/subidit/rover-resume?tab=readme-ov-file
+https://github.com/sb2nov/resume
+
+Editor de Latex
+https://www.overleaf.com/
+
+Score de CVs para ATS:
+https://cv.marfin.co/auth
